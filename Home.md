@@ -1,2 +1,2 @@
 Welcome to the MailTrackerTest wiki!
-![Selenium Multibrowser](https://www.udemy.com/automate-tests-using-selenium-webdriver-with-java-cucumber/)
+[Selenium](http://www.teknotrait.com/blog/article/Create-a-Cucumber-Project-by-Integrating-maven-cucumber-selenium-eclipse)
